@@ -1,0 +1,3 @@
+**Manuscript data and figure support in NeMO Archive and Analytics**
+
+Often, readers of papers containing complex genomic data want to both access the raw data for their own analysis and the analysis presented in the original paper. Further, the exact presentation of either genomic data or single-cell data is central to the conclusions made in the paper and are incredibly important. The goal of the NeMO archive is be a repository and easy access to raw and analysis files. Authors have no limit to the types of analysis files they want to store 
