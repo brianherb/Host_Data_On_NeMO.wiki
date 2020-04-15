@@ -10,5 +10,7 @@ Here we see the data is organized by modality and the lab that generated the dat
 
 ![dropdown](https://user-images.githubusercontent.com/13540148/79374549-64ce9880-7f25-11ea-8e0d-365683b09f4a.png)
 
+Clicking on the "Identifier" link downloads the BDBag. This BDBag is like a zip file, however in this case it is a collections of URL's to the data stored on the NeMO Archive. The user can use [BDBag software](https://bd2k.ini.usc.edu/tools/bdbag/) to open the BDBag and download data. Alternatively, clicking on the "Source Data URL" link brings the user to a directory of the data where individual files can be directly downloaded. Example: 
 
+![Directory Example](https://user-images.githubusercontent.com/13540148/79375405-9300a800-7f26-11ea-9d41-3d2844d27065.png)
 
