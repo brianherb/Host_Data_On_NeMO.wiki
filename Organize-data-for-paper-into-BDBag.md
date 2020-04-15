@@ -2,4 +2,7 @@ NeMO archive helps the authors of manuscripts to organize their data and make th
 
 ![Landing_Page](https://user-images.githubusercontent.com/13540148/79372611-f3421a80-7f23-11ea-97fe-b73812746743.png)
 
+This landing page provides information about the manuscript and an overall snapshot of the data. In the upper right corner there are tabs for the "raw" and "analysis" files. For this example, clicking on the "raw" tab leads the user to this page: 
+
+![Raw_landing_page](https://user-images.githubusercontent.com/13540148/79373826-f984c680-7f24-11ea-9f6c-ccb510980232.png)
 
