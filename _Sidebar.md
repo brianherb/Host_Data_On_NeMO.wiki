@@ -1,4 +1,4 @@
 Overview
 * [Upload data to NeMO Archive](https://github.com/brianherb/Host_Data_On_NeMO/wiki/Uploading-data-to-NeMO-Archive)
-* Organize data for paper into BDBag
+* [Organize data for paper into BDBag](https://github.com/brianherb/Host_Data_On_NeMO/wiki/Organize-data-for-paper-into-BDBag)
 * Displaying data on NeMO Archive
