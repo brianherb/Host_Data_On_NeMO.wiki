@@ -6,3 +6,9 @@ This landing page provides information about the manuscript and an overall snaps
 
 ![Raw_landing_page](https://user-images.githubusercontent.com/13540148/79373826-f984c680-7f24-11ea-9f6c-ccb510980232.png)
 
+Here we see the data is organized by modality and the lab that generated the data. Clicking on any tab reveals dropdown menu like: 
+
+![dropdown](https://user-images.githubusercontent.com/13540148/79374549-64ce9880-7f25-11ea-8e0d-365683b09f4a.png)
+
+
+
