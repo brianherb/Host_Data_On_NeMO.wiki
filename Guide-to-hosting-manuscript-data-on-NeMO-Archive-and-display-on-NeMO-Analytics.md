@@ -1,1 +1,10 @@
-Welcome to the Host_Data_On_NeMO wiki!
+Manuscript data and figure support in NeMO Archive and Analytics
+
+Often, readers of papers containing genomic data want to both access the raw data for their own analysis and the analysis presented in the original paper. Further, the exact presentation of either genomic data or single-cell data is central to the conclusions made in the paper and are incredibly important. The goal of the NeMO archive is be a repository and easy access to raw and analysis files. Authors have no limit to the types of analysis files they want to store and are encouraged to share metadata that supports the figures in their papers. This manual is designed to help authors upload and display their data across NeMO.
+
+Steps:
+
+Upload data to NeMO Archive
+Organize manuscript data into BDBag
+Display manuscript data on NeMO Archive
+Data formatting for upload to NeMO Archive
