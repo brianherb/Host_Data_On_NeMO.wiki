@@ -12,4 +12,4 @@ Steps:
 
 [3. Display manuscript data on NeMO Archive](https://github.com/brianherb/Host_Data_On_NeMO/wiki/Display-manuscript-data-on-NeMO-Archive). 
 
-[4. Data formatting for upload to NeMO Archive](https://github.com/brianherb/Host_Data_On_NeMO/wiki/Data-formatting-for-upload-to-NeMO-Archive). 
+[4. Data formatting for upload to NeMO Analytics](https://github.com/brianherb/Host_Data_On_NeMO/wiki/Data-formatting-for-upload-to-NeMO-Archive). 
